@@ -19,22 +19,22 @@ cache:
 * 2. memcache (aws managed service)
 
 cache has:
-instance type
-like rds even cache has an endpoint
-we need:
-    subnet group 
-    security group: port 6379(redis)
-    VPC
-    ex: cache.m5.xlarge
-***cache does not have storage, it store data in inmemory(we store data in format of keys&values)
-    ex: key1:value
-        key2:value
+* instance type
+* like rds even cache has an endpoint
+* we need:
+*     subnet group 
+*     security group: port 6379(redis)
+*     VPC
+*     ex: cache.m5.xlarge
+* ***cache does not have storage, it store data in inmemory(we store data in format of keys&values)
+*     ex: key1:value
+*         key2:value
 
-we can log in to the cache:
-by Rediscli
-    Redis CLI commands:
-        we can delete specific keys in the cache:
-            ex: del key
+* we can log in to the cache:
+* by Rediscli
+*     Redis CLI commands:
+*         we can delete specific keys in the cache:
+*             ex: del key
 ***should not run key * in cache the entire cache will go do the same thing inside the database should not do select *
 
 we can take cache backup and restore it
@@ -55,8 +55,8 @@ read only-- replica(many replicas we can have )
 
 databases types:
 ------------------
-SQL -structures query language - employee storage, etc,...
-non SQL - nonstructured query language -- maps data, youtube searching, flip kart data storing, etc.
+* SQL -structures query language - employee storage, etc,...
+* non SQL - nonstructured query language -- maps data, youtube searching, flip kart data storing, etc.
 
 RDS(PAAS):(relational database service)
 ----------------------------------------
@@ -65,11 +65,11 @@ RDS(PAAS):(relational database service)
 if you want to take the backup:
 ------------------------------
 we have two ways
-1. aws will take the backups automatically based on how you configured while creating rds
-    the problem with this is you cannot take particular database backup, whenever it takes a backup it takes the entire data of the different databases in the rds.
+* 1. aws will take the backups automatically based on how you configured while creating rds
+     --> the problem with this is you cannot take particular database backup, whenever it takes a backup it takes the entire data of the different databases in the rds.
 
-2. manually taking database backup
-    you can take a backup of the particular database
+* 2. manually taking database backup
+     --> you can take a backup of the particular database
 
 will store those database backups into s3
 
@@ -95,11 +95,11 @@ once you take a backup you have to take care of the storage of the bastion if yo
 
 types of deployment:
 --------------------
-cold deployment:
+* cold deployment:
 -----------------
-stop server-------deploy code--------start the server
+    stop server-------deploy code--------start the server
 
-hot deployment:
+* hot deployment:
 ---------------
-we are deploying the code in the server when the server is running
+    we are deploying the code in the server when the server is running
 
