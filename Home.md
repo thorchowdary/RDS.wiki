@@ -21,14 +21,14 @@ cache:
 cache has:
 * instance type
 * like rds even cache has an endpoint
-* we need:
+* We need:
 *     subnet group 
 *     security group: port 6379(redis)
 *     VPC
-*     ex: cache.m5.xlarge
-* ***cache does not have storage, it store data in inmemory(we store data in format of keys&values)
-*     ex: key1:value
-*         key2:value
+      ex: cache.m5.xlarge
+  ***cache does not have storage, it store data in inmemory(we store data in format of keys&values)
+     ex: key1:value
+         key2:value
 
 * we can log in to the cache:
 * by Rediscli
